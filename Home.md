@@ -4,6 +4,11 @@
 
 A broadcast-grade cricket analytics dashboard that replays every ball of every IPL match from 2008–2025, rendered in a TV-style interface with live weather, tactical fielding overlays, and ball-by-ball state management.
 
+<sup>🏎️ Inspired by <a href="https://github.com/IAmTomShaw/f1-race-replay"><b>F1 Race Replay</b></a> by Tom Shaw</sup>
+<br>
+
+
+
 ## 📋 Overview
 
 **ipl-viz** is a desktop application that transforms raw Cricsheet JSON match data into an interactive, ball-by-ball replay experience. 
