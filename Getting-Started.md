@@ -10,8 +10,18 @@
 
 ## Installation & Launch
 
-Clone the repository and install dependencies:
-```bash
-git clone [https://github.com/your-username/ipl-viz.git](https://github.com/your-username/ipl-viz.git)
+#### Clone the repository and install dependencies:
+```
+git clone https://github.com/manojpisini/ipl-viz.git
+```
+```
 cd ipl-viz
-uv sync  # Or: pip install -r requirements.txt
+```
+#### Requirements
+```
+uv sync  
+```
+##### Or 
+```
+pip install -r requirements.txt
+```
