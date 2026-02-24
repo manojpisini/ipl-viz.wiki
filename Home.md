@@ -1,11 +1,10 @@
-# Welcome to IPL VIZ
+# Welcome to IPL VIZ 
+
+<sup>🏎️ Inspired by <a href="https://github.com/IAmTomShaw/f1-race-replay"><b>F1 Race Replay</b></a> by Tom Shaw</sup>
 
 **Real-Time IPL Match Replay & Visualization Engine**
 
 A broadcast-grade cricket analytics dashboard that replays every ball of every IPL match from 2008–2025, rendered in a TV-style interface with live weather, tactical fielding overlays, and ball-by-ball state management.
-
-<sup>🏎️ Inspired by <a href="https://github.com/IAmTomShaw/f1-race-replay"><b>F1 Race Replay</b></a> by Tom Shaw</sup>
-<br>
 
 
 
