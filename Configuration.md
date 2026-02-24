@@ -1,4 +1,3 @@
-```markdown
 # ⚙️ Configuration & Data
 
 ## 📊 Data Source
@@ -21,3 +20,4 @@ All runtime constants are defined in `main.py::Config`:
 * **State Mutations:** `0` (immutable) via `@dataclass(frozen=True, slots=True)`
 * **Memory per Event:** Minimized (`slots=True` eliminates `__dict__` overhead)
 * **Network Calls:** `1 per venue/date` (JSON file cache)
+---
