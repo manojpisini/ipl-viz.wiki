@@ -37,3 +37,5 @@ This architecture makes the entire replay **deterministic and seekable** — you
                     │   Pygame    │     │  MatchState   │
                     │   Display   │     │  (immutable)  │
                     └─────────────┘     └───────────────┘
+
+---
